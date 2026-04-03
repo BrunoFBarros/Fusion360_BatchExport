@@ -1,0 +1,11 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "id": "FusionBatchExport",
+    "author": "Bruno Barros",
+    "description": { "": "Batch export Fusion 360 bodies to STL or STEP." },
+    "version": "1.0.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
